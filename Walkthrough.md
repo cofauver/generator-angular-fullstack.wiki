@@ -7,6 +7,6 @@ Here I'm going to detail my adventures reading this code and the lessons to be l
 
 ####[App structure](https://github.com/cofauver/generator-angular-fullstack/wiki/App-Strucutre)
 
-####Sass
-####Grunt
-####Node
+####[Sass](https://github.com/cofauver/generator-angular-fullstack/wiki/Sass)
+####[Grunt](https://github.com/cofauver/generator-angular-fullstack/wiki/Grunt)
+####[Node](https://github.com/cofauver/generator-angular-fullstack/wiki/Node)
