@@ -1,0 +1,1 @@
+Node.js is serverside javascript. This is another case where the syntax isn't hard to pick up, but the structure can be illusive without a strong example.
