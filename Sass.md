@@ -10,7 +10,7 @@ I started by inspecting the banner, finding itâ€™s color (#4393B9), and ctrl-Fâ€
 
 and the comment
 
-// Component styles are injected through grunt
-// injector
+    // Component styles are injected through grunt
+    // injector
 
 This fills me in on the structure of the stylesheets and what happens to them to allow them to be expressed on my site.
